@@ -1,0 +1,25 @@
+name = "SearchAndRescueProblem"
+uuid = "2ccdc5cf-3a98-46f1-a884-52e1cd74f668"
+version = "0.0.1"
+
+[deps]
+Graphs = "86223c79-3864-5bf0-83f7-82e725a168b6"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MOMDPs = "77fc6e33-3f81-4304-8123-5a68e6b3eeb4"
+MetaGraphs = "626554b9-1ddb-594c-aa3c-2596fe9399a5"
+PGFPlotsX = "8314cec4-20b6-5062-9cdb-752b83310925"
+POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
+POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+SARSOP = "cef570c6-3a94-5604-96b7-1a5e143043f2"
+
+[compat]
+Graphs = "1.13.0"
+JLD2 = "0.5.15"
+MOMDPs = "0.1.1"
+MetaGraphs = "0.8.0"
+PGFPlotsX = "1.6.2"
+POMDPTools = "1.1.0"
+Plots = "1.40.14"
+SARSOP = "0.6.0"

@@ -1,0 +1,10 @@
+.DS_Store
+Manifest.toml
+sandbox.jl
+*.pomdpx
+*.out
+.vscode
+check_vs_original.jl
+gen_gifs.jl
+policy_1200.jld2
+SearchAndRescueProblem.jl/policies/*
